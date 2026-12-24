@@ -7,7 +7,7 @@
 
     <groupId>com.example</groupId>
     <artifactId>Release</artifactId>
-    <version>24.2.0</version>
+    <version>25.2.0</version>
     <packaging>war</packaging>
 
     <properties>
